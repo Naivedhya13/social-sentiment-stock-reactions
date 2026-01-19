@@ -1,0 +1,20 @@
+# venv
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# data (keep samples)
+data/*
+!data/sample_tweets.csv
+!data/sample_prices.csv
+!data/.gitkeep
+
+# outputs
+reports/*
+!reports/.gitkeep
+
+# misc
+.DS_Store
